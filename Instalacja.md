@@ -1,5 +1,9 @@
+## Dodatkowe pakiety
+Przed urchomieniem LightCsv konieczna jest instalacja curl.
 
-Instalacja wymaga konfiguracji Apacha2 i włączenia RewriteEngine:
+Do automatycznej instalacji smartów potrzebna jest również klasa ZipArchive. 
+
+LightCsv wymaga konfiguracji Apacha2 i włączenia RewriteEngine:
 ```
 RewriteEngine On
 RewriteCond %{HTTP:Authorization} ^(.*)
