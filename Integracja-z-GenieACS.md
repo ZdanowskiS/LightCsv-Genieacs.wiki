@@ -15,3 +15,7 @@
 
 Do komunikacji z GenieACS potrzebna jest jedynie klasa LCsvGenieacsApi. Pozostałe elementy można zmienić stosownie do potrzeb systemu z którym ma ona współpracować.
 Dwustronna komunikacja wymaga również klasy LCsvGenieacsServer.
+
+## GenieACS
+
+Skonfigurowanie CPE przy zgłoszeniu _0 Bootstrap_ wymaga przeniesienia do GenieACS skryptu ext, provisioningu i ustawienia stosownego preseta.
