@@ -3,9 +3,9 @@ Welcome to the LightCsv-Genieacs wiki!
 LightCsv-GenieACS pozwala przechowywać parametry konfiguracji CPE oraz w ograniczonym zakresie kontrolować urządzenia.
 Pełna funkcjonalność wymaga instalacja SMART-ów.
 
-Głównym celem LightCSV jest pokazanie działającego przykładu integracji GenieACS. Tym samym ułatwiając integrację dowolnego istniejącego rozwiązania z GenieACS. Z tego też powodu LightCSV nieużywa żadnego frameworka. Poza Smartami dla wyglądu cały kod jest niezależny od dodatkowych elementów w tym composera. Sprowadza to instalację do minimum kroków i upraszcza kod eliminując zewnętrzne zależności.
+Głównym celem LightCSV jest pokazanie działającego przykładu integracji GenieACS. Tym samym ułatwiając integrację dowolnego istniejącego rozwiązania z GenieACS. Z tego też powodu LightCSV nieużywa żadnego frameworka. Poza Smartami dla wyglądu, cały kod jest niezależny od dodatkowych elementów w tym composera. Sprowadza to instalację do minimum kroków i upraszcza kod, eliminując zewnętrzne zależności.
 
-Jednocześnie LightCSV może byś używany do produkcyjnej konfiguracji niektórych modelów urządzeń. Niepozwala na rozbicie konfiguracji na etapy. Pozwala jednak zarządzać urządzeniami i testować funkcjonalności nowych modelów.
+Jednocześnie LightCSV może byś używany do produkcyjnej konfiguracji niektórych modelów urządzeń. Niepozwala na wykonanie konfiguracji w wielu etapach. Pozwala jednak konfigurować prostrze przypadki, zarządzać urządzeniami i testować funkcjonalności nowych modelów.
 
 Zanim przydatny będzie LightCSV lub inne analogiczne rozwiazanie konieczne jest uruchomienie DHCP, Genieacs i zrozumienie jak skonfigurować posiadane urządzenia. LightCSV zamyka łańcych narzędzi potrzebnych do automatycznej konfiguracji CPE z wykorzystaniem protokołu TR-069.
 
