@@ -3,15 +3,15 @@ Welcome to the LightCsv-Genieacs wiki!
 LightCsv-GenieACS pozwala przechowywać parametry konfiguracji CPE oraz w ograniczonym zakresie kontrolować urządzenia.
 Pełna funkcjonalność wymaga instalacja SMART-ów.
 
-Głównym celem LightCSV jest pokazanie działającego przykładu integracji GenieACS. Tym samym ułatwiając integrację dowolnego istniejącego rozwiązania z GenieACS. Z tego też powodu LightCSV nieużywa żadnego frameworka. Poza Smartami dla wyglądu, cały kod jest niezależny od dodatkowych elementów w tym composera. Sprowadza to instalację do minimum kroków i upraszcza kod, eliminując zewnętrzne zależności.
+Głównym celem LightCSV jest pokazanie działającego przykładu integracji GenieACS. Tym samym ułatwiając integrację dowolnego istniejącego rozwiązania z GenieACS. Z tego też powodu LightCSV nieużywa żadnego frameworka. Konstrukcja rozwiązania jest tak minimalistyczna jak to mozliwe dla realizacji założeń projektu.
 
-Jednocześnie LightCSV może byś używany do produkcyjnej konfiguracji niektórych modelów urządzeń. Niepozwala na wykonanie konfiguracji w wielu etapach. Pozwala jednak konfigurować prostrze przypadki, zarządzać urządzeniami i testować funkcjonalności nowych modelów.
+Jednocześnie LightCSV może być używany jako część produkcyjnego systemu. Dla konfiguracji które mogą być wykonywane w jednym etapie, powinno to być rozwiązanie wystarczające. Dodatkowo daje możliwości testowania wybranych funkcjonalności nowych modelów CPE.
 
 Zanim przydatny będzie LightCSV lub inne analogiczne rozwiazanie konieczne jest uruchomienie DHCP, Genieacs i zrozumienie jak skonfigurować posiadane urządzenia. LightCSV zamyka łańcych narzędzi potrzebnych do automatycznej konfiguracji CPE z wykorzystaniem protokołu TR-069.
 
 # DHCP
 
- Nie każdy serwer dhcp obsługuje opcję 43.
+Nie każdy serwer dhcp obsługuje opcję 43.
 Dostępny na Linuxie _isc-dhcp-server_  pozwala na konfigurację wybranych opcji. Wymagane parametry mogą się zmieniać zależnie od modelu. Dla wielu modelów możliwe jest definiowanie klas identyfikowanych po fragmencie adresu MAC.
 ```
 option space tr069;
@@ -45,6 +45,6 @@ W takiej sytuacji LightCsv w bieżącej formie przestaje być wystarczający. Ni
 
 # Urządzenia kompatybilne z TR-069
 
-Szukając urządzeń kompatybilnych z tym rozwiazaniem, można kontaktować się z: ziemowitm@icloud.com.
+Szukając urządzeń kompatybilnych z tym rozwiązaniem, można kontaktować się z: ziemowitm@icloud.com.
 
 Wsparcie we wdrożeniach: sylwesterzdanowski@gmail.com
