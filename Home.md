@@ -39,7 +39,8 @@ Zakładając że login i hasło pokrywają się z danymi w GenieACS. Powyższa 
 
 Urządzenie po otrzymaniu opcji 43  DHCP zgłosi sie do ACS z _eventem_ _0 Bootstrap_. Preset może uruchomić provisioning dla konkretnego urządzniea na bazie SN. Jednak przy większej ilości urządzeń utrzymywanie konfiguracji per urządzenie w formie provisioningu stanie się nieporęczne. Provisioningi może przekazywać dane do skryptów rozszerzających, następnie konfigurować CPE na bazie odpowiedzi.
 W przypadku bardziej złożonych konfiguracji konieczne jest ich wykonywanie w etapach. Jednolity sposób przechowywania danych w LightCsv nie daje takich możliwości.
-(GMS)[https://github.com/ZdanowskiS/GMS] z podziałem konfiguracji na _akcje_ daje możliwość podziału konfiguracji na etapy.
+
+[GMS](https://github.com/ZdanowskiS/GMS) z podziałem konfiguracji na _akcje_, daje możliwość ustawiania urządzenia w etapach.
 
 ## Provisioning
 
@@ -47,8 +48,12 @@ Skrypty te moga działać na CPE i wywoływać rozszerzenia. Nie mogą jednak be
 
 ## Extensions
 
-Skrypty te służą do komunikacji z innymi systemami. W przypadku LightCSV provisioning prekazuje _SN_ i _device id_ do skryptu get_fileconfig. Z kolei skrypt rozszerający łączy się z API pod wskazanym adresem. W tym przypadku na porcie 80 bez użycia SSL.
+Skrypty te służą do komunikacji z innymi systemami. W przypadku LightCSV provisioning prekazuje _SN_ i _device id_ do skryptu get_fileconfig. Z kolei skrypt rozszerający łączy się z LightCSV pod wskazanym adresem. W tym przypadku na porcie 80 bez użycia SSL.
 W odpowiedzi LightCSV przekazuje listę poleceń jaka zostanie wykoanana przez provisioning
+
+# LightCSV-Genieacs
+
+LightCSV stanowi ostatni element łańcucha narzędzi do konfiguracji CPE. Dzięki API nie tylko przechowuje dane ale też pozwala je zmieniać z użyciem innych narzędzi.
 
 # Urządzenia kompatybilne z TR-069
 
