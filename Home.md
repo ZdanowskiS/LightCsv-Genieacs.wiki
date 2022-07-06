@@ -37,11 +37,18 @@ Zakładając że login i hasło pokrywają się z danymi w GenieACS. Powyższa 
 # GenieACS
 [Instrukcja instalacji GenieACS](http://docs.genieacs.com/en/latest/installation-guide.html) dostępna jest na stronach projektu.
 
-Skonfigurowanie urządzenia zależnie od potrzebnych opcji i zachowania danego modelu może wymagać podzielenia procesu na wiele kroków. W prostym wariancie zgłaszające się urządzenie z eventem _0 Bootstrap_ otrzymuje pełną konfigurację.
-Preset uruchamia provisioning, który przekazuje parametry i dane. Informacje te mogą być wczytane z innego systemu jak LightCsv-Genieacs. Mogą również być wpisane w samym provisioningu. Jednak przy większej ilości CPE właściwie niemożliwe jest zarządzanie takim rozwiązaniem.
+Urządzenie po otrzymaniu opcji 43  DHCP zgłosi sie do ACS z _eventem_ _0 Bootstrap_. Preset może uruchomić provisioning dla konkretnego urządzniea na bazie SN. Jednak przy większej ilości urządzeń utrzymywanie konfiguracji per urządzenie w formie provisioningu stanie się nieporęczne. Provisioningi może przekazywać dane do skryptów rozszerzających, następnie konfigurować CPE na bazie odpowiedzi.
+W przypadku bardziej złożonych konfiguracji konieczne jest ich wykonywanie w etapach. Jednolity sposób przechowywania danych w LightCsv nie daje takich możliwości.
+(GMS)[https://github.com/ZdanowskiS/GMS] z podziałem konfiguracji na _akcje_ daje możliwość podziału konfiguracji na etapy.
 
-W bardziej złożonych sytuacjach, urządzenia są czasowo rozłączane w trakcie konfiguracji. Wówczas dalsza część konfiguracji musi odbyć się po ponownym zgłoszeniu urządzenia.
-W takiej sytuacji LightCsv w bieżącej formie przestaje być wystarczający. Nie uwzględnia on bowiem kontynuowania konfiguracji rozbitej na etapy.
+## Provisioning
+
+Skrypty te moga działać na CPE i wywoływać rozszerzenia. Nie mogą jednak bezpośrednio łączyć się ze światem zewnętrznym. W przypadku LightCSV, dla nieskonfigurowanego urządzenia skrypt wywoła rozszerzenie i wykona otrzymane polecenia.
+
+## Extensions
+
+Skrypty te służą do komunikacji z innymi systemami. W przypadku LightCSV provisioning prekazuje _SN_ i _device id_ do skryptu get_fileconfig. Z kolei skrypt rozszerający łączy się z API pod wskazanym adresem. W tym przypadku na porcie 80 bez użycia SSL.
+W odpowiedzi LightCSV przekazuje listę poleceń jaka zostanie wykoanana przez provisioning
 
 # Urządzenia kompatybilne z TR-069
 
