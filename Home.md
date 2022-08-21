@@ -5,9 +5,9 @@ Pełna funkcjonalność wymaga instalacja SMART-ów.
 
 Głównym celem LightCSV, jest pokazanie działającego przykładu integracji GenieACS. Tym samym ułatwiając integrację dowolnego istniejącego rozwiązania z GenieACS. Z tego też powodu LightCSV nie używa żadnego frameworka. Konstrukcja rozwiązania jest tak minimalistyczna jak to możliwe dla realizacji założeń projektu.
 
-Jednocześnie LightCSV może być używany jako część produkcyjnego systemu. Powinno być to rozwiązanie wystarczające dla CPE które można skonfigurować w jednym etapie. Dodatkowo daje możliwości testowania wybranych funkcjonalności nowych modelów CPE. Więcej możliwości daje [GMS](https://github.com/ZdanowskiS/GMS). Nie posiada on jednak API odpowiadającego na zapytania GenieACS ani wtyczki łączącej z LMS [[LMSLCsvGenieacsPlugin](https://github.com/ZdanowskiS/LMSLCsvGenieacsPlugin)](https://github.com/ZdanowskiS/LMSLCsvGenieacsPlugin)
+Jednocześnie LightCSV może być używany jako część produkcyjnego systemu. Powinno być to rozwiązanie wystarczające dla CPE które można skonfigurować w jednym etapie. Dodatkowo daje możliwości testowania wybranych funkcjonalności nowych modelów CPE. Więcej możliwości daje [GMS](https://github.com/ZdanowskiS/GMS). Nie posiada on jednak skryptów odpowiedzialnych za komunikację po stronie GenieACS, ani wtyczki łączącej z LMS [LMSLCsvGenieacsPlugin](https://github.com/ZdanowskiS/LMSLCsvGenieacsPlugin)
 
-Zanim przydatny będzie LightCSV lub inne analogiczne rozwiązanie konieczne jest uruchomienie DHCP, GenieACS i zrozumienie jak skonfigurować posiadane urządzenia. LightCSV (lub GMS) zamyka łańcuch narzędzi potrzebnych do automatycznej konfiguracji CPE z wykorzystaniem protokołu TR-069.
+Zanim przydatny będzie LightCSV lub inne analogiczne rozwiązanie, konieczne jest uruchomienie DHCP. Nastęþnie GenieACS i zrozumienie jak skonfigurować posiadane urządzenia. LightCSV (lub GMS) zamyka łańcuch narzędzi potrzebnych do automatycznej konfiguracji CPE z wykorzystaniem protokołu TR-069.
 
 # DHCP
 
